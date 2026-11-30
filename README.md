@@ -4,6 +4,8 @@ A 16-page executive report built in SAS Viya Visual Analytics on the Sample Supe
 
 ![Executive dashboard](images/01-executive-dashboard.png)
 
+**[Read the full 16-page report (PDF)](report/SAS_Viya_Executive_Report.pdf)**
+
 ## What it answers
 
 Why does a business with $2.3M in sales keep a 12.5 percent profit margin, and what should it change?
